@@ -1,0 +1,12 @@
+let r;
+r=+prompt("what is the radius:");
+console.log("radius is :"+ r);
+let a,c,d;
+const pi=3.14;
+a=pi*(r**2);
+console.log("area of circle is :"+a);
+d=2*r;
+console.log("diameter is:"+d);
+c=2*pi*r;
+console.log("circumference is:"+c);
+alert("area is:" + a + "circumference is :"+ c + "area is :"+ a);
